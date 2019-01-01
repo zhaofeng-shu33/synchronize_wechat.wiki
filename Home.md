@@ -16,3 +16,4 @@ The problem is that the structure of the posts change with time. The developer s
 * For an official account **mzxlhn**, there are about 460 articles. The plugin fails for some articles. 
 If the failure reason is *timeout*, you can copy the url to the textarea and manually update the article. 
 * audio failed.
+* The visit to WeChat article server can not be too frequent.
