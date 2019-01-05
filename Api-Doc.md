@@ -15,6 +15,6 @@ Parameters:
    * **change\_post_time**, if equals 'true', use current time to publish the post.
 
 Returned Results: *application/json*
-* err_code type int, if larger than 0, no err_occurs.
+* status_code type int, if larger than 0, no err_occurs.
 * err_msg type string, See [[Error-Message]]
 * data
