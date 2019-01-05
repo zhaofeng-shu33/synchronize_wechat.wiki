@@ -8,3 +8,4 @@
 | -6 | media sideload error                  |
 | -7 | update post error                     |
 | -8 | insert post error                     |
+| -9 | invalid num given                     |
