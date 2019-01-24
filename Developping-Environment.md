@@ -13,6 +13,11 @@ phpunit tests
 ```
 The testing process uses assets directory for cache.
 
+You can use `filter` option to run a specific test:
+```shell
+phpunit tests\TeachTest.php --filter=TeachTest::test_sync_wechat_upload_image_false
+```
+
 # cache
 the html page is cached within asset directory. The file name is `sha1(url)`, which is 40 character-length string. 
 The url is first escaped by `esc_url`(wordpress utility function) and then replace http with https. Finally, it is passed to `sha1` function to generate the file name.
