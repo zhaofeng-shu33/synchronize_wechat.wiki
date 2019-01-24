@@ -1,4 +1,4 @@
-Welcome to the wechat_synchronize_to_wordpress wiki!
+Welcome to the synchronize_wechat wiki!
 
 # File Description
 
